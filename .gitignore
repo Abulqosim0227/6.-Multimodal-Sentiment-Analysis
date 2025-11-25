@@ -1,0 +1,37 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+.DS_Store
+Thumbs.db
+data/*.mp4
+data/*.wav
+data/*.mp3
+models/*.pkl
+models/*.h5
+.env
+.vscode/
+.idea/
+
+# FFmpeg installation
+ffmpeg*/
+ffmpeg*.zip
+ffmpeg*.tar.xz
+
+# Temporary files
+temp_*
+*.wav
+*.mp3
+*.mp4
